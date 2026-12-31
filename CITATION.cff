@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "NANOSYSTEM"
+version: "2.0.0"
+date-released: "2026-12-30"
+doi: "10.5281/zenodo.25802235"
+abstract: "Desktop scientific image-analysis software for SEM/TEM and optical microscopy particle measurement and morphological characterization."
+authors:
+  - family-names: "Jurado Muñoz"
+    given-names: "Henry Alejandro"
+    orcid: "https://orcid.org/0009-0009-2955-7260"
+    affiliation: "Universidad Politécnica de Tapachula"
+repository-code: "https://zenodo.org/records/25802235"
+keywords:
+  - nanotechnology
+  - SEM
+  - TEM
+  - microscopy
+  - image analysis
+references:
+  - type: article
+    title: "Microplastics in bottled water sold in Mexico: Occurrence, polymer composition and human exposure assessment"
+    journal: "Journal of Hazardous Materials: Plastics"
+    volume: 5
+    year: 2026
+    start: 100078
+    doi: "10.1016/j.hazmp.2026.100078"
+    notes: "Cites Nanosystem software (version 1.0) as reference [39]."
